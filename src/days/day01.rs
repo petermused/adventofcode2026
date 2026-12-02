@@ -1,3 +1,5 @@
+#![expect(dead_code)]
+
 use std::cmp::Reverse;
 use std::collections::HashMap;
 use std::error::Error;
